@@ -1,5 +1,5 @@
 
-// MOBILE NAVIGATION
+
 let menuButton = document.getElementById("menu-button");
 let navLinks = document.querySelector(".nav-links");
 
@@ -16,7 +16,7 @@ if (menuButton && navLinks) {
 }
 
 
-// FOOTER YEAR
+
 let year = document.getElementById("year");
 
 if (year) {
@@ -24,7 +24,7 @@ if (year) {
 }
 
 
-// CONTACT FORM
+
 let contactForm = document.getElementById("contact-form");
 
 if (contactForm) {

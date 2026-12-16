@@ -1,5 +1,5 @@
 
-/* BASIC SETTINGS */
+
 
 * {
     margin: 0;
@@ -25,10 +25,10 @@ section {
 }
 
 span {
-    color: #2563eb;
+    color: #0c1323;
 }
 
-/* NAVIGATION */
+
 
 header {
     position: fixed;
@@ -84,7 +84,7 @@ header {
     cursor: pointer;
 }
 
-/* HOME */
+
 
 .home {
     min-height: 100vh;
@@ -160,7 +160,7 @@ header {
     border-radius: 5px;
 }
 
-/* SECTION HEADINGS */
+
 
 .section-heading {
     text-align: center;
@@ -175,7 +175,7 @@ header {
     font-size: 32px;
 }
 
-/* ABOUT */
+
 
 .about {
     background: #f1f5f9;
@@ -194,7 +194,7 @@ header {
     color: #64748b;
 }
 
-/* SKILLS */
+
 
 .skills {
     background: white;
@@ -266,7 +266,7 @@ header {
     color: #2563eb;
 }
 
-/* CONTACT */
+
 
 .contact {
     background: white;
@@ -354,7 +354,7 @@ header {
     color: #991b1b;
 }
 
-/* FOOTER */
+
 
 footer {
     padding: 25px;
@@ -362,7 +362,7 @@ footer {
     text-align: center;
 }
 
-/* TABLET */
+
 
 @media (max-width: 992px) {
     section {
@@ -379,7 +379,7 @@ footer {
     }
 }
 
-/* MOBILE */
+
 
 @media (max-width: 600px) {
     section {
@@ -444,7 +444,7 @@ footer {
     }
 }
 
-/* SMALL PHONES */
+
 
 @media (max-width: 380px) {
     .skills-container {
